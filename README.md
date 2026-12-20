@@ -1,7 +1,7 @@
 <h2>InStep — comman login for all my project </h2> — <a href="https://instep-jet.vercel.app/people">https://instep-jet.vercel.app/people</a>
 <p>Built a platform for comman login for all my project — supports a centralize auth  operations , user authentication.</p>
 
-<h2>Merkit — Digital Time Capsule</h2> — <a href="https://github.com/anshu0a/merkitServer">https://github.com/anshu0a/merkitServer</a>
+<h2>Merkit — Digital Time Capsule</h2> — <a href="https://merkit-ten.vercel.app/">https://merkit-ten.vercel.app/</a>
 <p>Built a platform for creating scheduled multimedia time capsules — supports scheduled content release, user authentication, and an immersive UI for saving and revisiting memories.</p>
 
 
